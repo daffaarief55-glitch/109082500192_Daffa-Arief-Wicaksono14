@@ -1,0 +1,5 @@
+=== UNGUIDED 3 - OUTPUT 1 ===
+BFS dari A: A B C D E F G H 
+
+=== UNGUIDED 3 - OUTPUT 2 ===
+BFS dari H: H D E F G B C A 
