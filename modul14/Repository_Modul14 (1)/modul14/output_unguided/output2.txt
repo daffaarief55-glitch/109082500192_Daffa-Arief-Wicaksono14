@@ -1,0 +1,5 @@
+=== UNGUIDED 2 - OUTPUT 1 ===
+DFS dari A: A B D H E F C G 
+
+=== UNGUIDED 2 - OUTPUT 2 ===
+DFS dari H: H D B A C F G E 
