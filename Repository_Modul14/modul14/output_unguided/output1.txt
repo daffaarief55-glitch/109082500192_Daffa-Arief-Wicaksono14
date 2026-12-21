@@ -1,0 +1,20 @@
+=== UNGUIDED 1 - OUTPUT 1 ===
+Node A terhubung ke: B C 
+Node B terhubung ke: A D E 
+Node C terhubung ke: A F G 
+Node D terhubung ke: B H 
+Node E terhubung ke: B H 
+Node F terhubung ke: C H 
+Node G terhubung ke: C H 
+Node H terhubung ke: D E F G 
+
+=== UNGUIDED 1 - OUTPUT 2 ===
+Node A terhubung ke: B C 
+Node B terhubung ke: A D E 
+Node C terhubung ke: A F G 
+Node D terhubung ke: B H 
+Node E terhubung ke: B H 
+Node F terhubung ke: C H 
+Node G terhubung ke: C H 
+Node H terhubung ke: D E F G 
+Node I terhubung ke: (tidak ada)
